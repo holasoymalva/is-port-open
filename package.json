@@ -1,0 +1,33 @@
+{
+  "name": "is-port-open",
+  "version": "1.0.0",
+  "description": "Check if a port is open on a given host",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "port",
+    "open",
+    "check",
+    "socket",
+    "network",
+    "tcp",
+    "cli",
+    "async"
+  ],
+  "author": "malvabombom",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/holasoymalva/is-port-open.git"
+  },
+  "bugs": {
+    "url": "https://github.com/holasoymalva/is-port-open/issues"
+  },
+  "homepage": "https://github.com/holasoymalva/is-port-open#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
